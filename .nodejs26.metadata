@@ -1,4 +1,4 @@
+bd4528e0974c29ffca88b7dcfa9238ed251ce395917665b850f4c50a19ff6ed4 SOURCES/packaging-scripts.tar.gz
 cb751fc5d46e218b6c71d69d9dea7ba98da937e2e41b662ad8313c9363d8b7e2 SOURCES/icu4c-78.3-data-bin-b.zip
 982619632b78887f1895b063e96e8c3cc7f99283337c8abbd05aa71635de613c SOURCES/icu4c-78.3-data-bin-l.zip
-d5d500e3eb495a3ba55b574f9fa444cca70970d17ceb906ff7bda7df94837452 SOURCES/node-v26.13.1-stripped.tar.gz
-06eb50eed764005daeff5d6278c237cc8bb8163fcaf0aa7580652eb536ed46c6 SOURCES/packaging-scripts.tar.gz
+32adc552371d1ca4b3df722315fa67bdd72259660a0c5b84202bdaf8cfaf86ee SOURCES/node-v26.15.0-stripped.tar.gz
